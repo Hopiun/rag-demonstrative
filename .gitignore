@@ -1,0 +1,16 @@
+# Environment & secrets
+.env
+
+# Vector stores (generated per experiment)
+vector_store/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# IDE & Jupyter
+.idea/
+.ipynb_checkpoints/
