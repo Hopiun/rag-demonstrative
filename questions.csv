@@ -1,0 +1,9 @@
+id,question,expected_answer,source,type
+1,How much money does each player receive at the start of Monopoly?,"£1,500",monopoly_rules.md,table-lookup
+2,How many points is a Wild Draw Four card worth when scoring a UNO round?,50 points,uno_rules.md,table-lookup
+3,What do you have to give up to exchange for one pig in Super Farmer?,2 sheep,super_farmer_rules.md,table-lookup
+4,What conditions must be met before a player can castle in chess?,King and rook have not moved; no pieces between them; the king is not in check and neither king nor rook can be captured on the next move,chess_rules.md,multi-condition
+5,"In Monopoly, if one Site of my complete colour group is mortgaged, can I build Houses or collect double rent on the unbuilt Sites?",No to both: Houses cannot be built and double rent cannot be collected while any Site of the group is mortgaged,monopoly_rules.md,multi-chunk
+6,"In Super Farmer, what do you lose if you roll both a wolf and a fox and you only have a small dog?",Everything except horses; the small dog is also lost because the wolf eats it,super_farmer_rules.md,contradiction
+7,Which of these games supports the largest number of players?,"UNO (2-10 players); Super Farmer is 2-6, chess is 2, Monopoly gives no explicit range",uno_rules.md; super_farmer_rules.md; chess_rules.md; monopoly_rules.md,aggregation
+8,Which squares do the king and the rook end up on after kingside castling?,Not in the context,none,unanswerable
